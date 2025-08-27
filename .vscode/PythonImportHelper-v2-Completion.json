@@ -1,0 +1,56 @@
+[
+    {
+        "label": "write_mode",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def write_mode():\n    with open(\"Audi.txt\", \"w\") as f:\n        f.write(\"This file was created in WRITE mode.\\n\")\n    print(\"✅ File created/overwritten in WRITE mode.\")\ndef append_mode():\n    with open(\"Audi.txt\", \"a\") as f:\n        f.write(\"This line was added in APPEND mode.\\n\")\n    print(\"✅ Line appended in APPEND mode.\")\ndef read_mode():\n    try:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "append_mode",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def append_mode():\n    with open(\"Audi.txt\", \"a\") as f:\n        f.write(\"This line was added in APPEND mode.\\n\")\n    print(\"✅ Line appended in APPEND mode.\")\ndef read_mode():\n    try:\n        with open(\"Audi.txt\", \"r\") as f:\n            content = f.read()\n        print(\"📖 File Content in READ mode:\\n\", content)\n    except FileNotFoundError:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "read_mode",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def read_mode():\n    try:\n        with open(\"Audi.txt\", \"r\") as f:\n            content = f.read()\n        print(\"📖 File Content in READ mode:\\n\", content)\n    except FileNotFoundError:\n        print(\"⚠️ File does not exist. Please use WRITE mode first to create it.\")\ndef read_write_mode():\n    try:\n        with open(\"Audi.txt\", \"r+\") as f:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "read_write_mode",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def read_write_mode():\n    try:\n        with open(\"Audi.txt\", \"r+\") as f:\n            old_content = f.read()\n            print(\"📖 Old Content:\\n\", old_content)\n            f.seek(0)\n            f.write(\"Updated Info\\n\")\n        print(\"✅ File updated in READ+WRITE mode.\")\n    except FileNotFoundError:\n        print(\"⚠️ File does not exist. Please use WRITE mode first to create it.\")",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "write_read_mode",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def write_read_mode():\n    with open(\"Audi 1.txt\", \"w+\") as f:\n        f.write(\"This file was opened in WRITE+READ mode.\\n\")\n        f.seek(0)\n        content = f.read()\n    print(\"📖 New Content in WRITE+READ mode:\\n\", content)\ndef append_read_mode():\n    with open(\"Audi 2.txt\", \"a+\") as f:\n        f.write(\"Extra line added in APPEND+READ mode.\\n\")\n        f.seek(0)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "append_read_mode",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def append_read_mode():\n    with open(\"Audi 2.txt\", \"a+\") as f:\n        f.write(\"Extra line added in APPEND+READ mode.\\n\")\n        f.seek(0)\n        content = f.read()\n    print(\"📖 File Content in APPEND+READ mode:\\n\", content)\n# -------- Main Menu --------\nwhile True:\n    print(\"\\n===== FILE ACCESS MODES MENU =====\")\n    print(\"1. Write Mode (w)\")",
+        "detail": "main",
+        "documentation": {}
+    }
+]
